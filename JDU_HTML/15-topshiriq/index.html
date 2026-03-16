@@ -1,0 +1,78 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+        <link rel="stylesheet" href="./main.css">
+        <script src="./app.js" defer></script>
+        <title>Document</title>
+    </head>
+    <body> 
+        <section class="background_fon">
+            <div class="section-1">
+                <div class="music-player">
+                    <div class="controls">
+                        <div class="controlss">
+                            <audio src="" class="audio"></audio>
+                            <i class='bx bx-fast-forward bx-rotate-180 bx-md' ></i>
+                            <i class='bx bx-play bx-lg' ></i>
+                            <i class='bx bx-fast-forward bx-md for' ></i>
+                        </div>
+                        <div class="musics">
+                            <div class="music" onclick="oyna(0)">                               
+                                <i class='bx bxs-music'></i>
+                                <i>AURORA - runaway</i>                   
+                            </div>
+                            <div class="music" onclick="oyna(1)">                               
+                                <i class='bx bxs-music'></i>
+                                <i>RAHMATILLA YUSUPOV - ketgim kelmayabdi</i>                             
+                            </div>
+                            <div class="music" onclick="oyna(2)">
+                                <i class='bx bxs-music'></i>
+                                <i>BILLIE EILISH - lovely</i>                          
+                            </div class="music">
+                            <div class="music" onclick="oyna(3)">
+                                <i class='bx bxs-music'></i>
+                                <i>MIYAGI - по уши в тебя влюблён</i>                               
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="section-2">
+                        <input type="text" class="city" placeholder="[city name]">
+                        <span><i class='bx bx-cloud bx-lg Cloud '></i></span>
+                        <div class="cloud"></div>
+                        <div class="temperature"></div>
+                        <div class="wind" style="font-size: 30px;"></div>
+                        <div class="homudity"></div>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <div class="section-3">
+                <div class="arrow_left">
+                    <i class='bx bx-chevron-left bx-lg  arrow'></i>
+                </div>
+                <div class="time">
+                    <div class="Time1"></div>
+                    <div class="date1"></div>
+                    <div class="hello"></div>
+                </div>
+                <div class="arrow_left">
+                    <i class='bx bx-chevron-right bx-lg arrow' ></i>
+                </div>
+            </div>
+
+            <div class="section-4">
+                <div class="arrows">
+                    <i class='bx bx-sync bx-lg'></i>
+                </div>
+                <div class="gaplar_author">
+                    <h2 class="gaplar"></h2>
+                    <h3 class="author"></h3>
+                </div>
+            </div>
+        </section>        
+    </body>
+</html>

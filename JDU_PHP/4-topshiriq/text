@@ -1,0 +1,19 @@
+1. PHPdayangi (4-topshiriq) nomli proekt yarating.
+
+
+2. fruits nomli array yarating va un 5 ta elementlar bo’lsin(Olma ,
+Nok , ..) . 2 ta yangi mevalar qo’shing ,2 ta mevani boshqa
+mevalarga o’zgartiring va oxirida html da tartiblangan ro’yhat
+yordamida chiqaring .
+
+
+3. months nomli array yarating va ushbu arrayga12 ta oy nomini
+kiriting va tartiblangan ro’yhatdan chiqaruvchi dastur tuzing .
+
+
+4. Talabalar nomli assosiativ array yarating (id, ismi , yoshi )
+kalitlari(key) bo’lsin. Arrayga 5 ta talaba ma’lumotlarini qo’shing.
+
+
+5. yangiliklar nomli assosiativ array yarating(sarlavha , batafsil)
+kalitlari (keys) bo’lsin . Arrayga 5 ta element qo’shing.

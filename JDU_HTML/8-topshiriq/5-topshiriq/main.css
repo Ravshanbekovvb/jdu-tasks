@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    margin: 10px;
+}
+
+.background {
+    background: linear-gradient(45deg,#2b94eb,#e86ab3);
+    min-height: 100vh;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+    "d1 d1 d2 d3"
+    "d1 d1 d2 d3"
+    "d4 d8 d2 d7"
+    "d4 d8 d2 d7"
+    "d5 d5 d9 d7"
+    "d5 d5 d9 d10"
+    "d6 d6 d6 d10"
+    "d6 d6 d6 d10";
+    min-height: 100vh;
+}
+
+.g {
+    background-color: rgba(215,202,235,0.3);
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(88, 88, 88);
+}
+
+.g h3 {
+    font-size: 40px;
+    background: inherit;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+.g1 {
+    grid-area: d1;    
+}
+.g2 {
+    grid-area: d2;    
+}
+.g3 {
+    grid-area: d3;    
+}
+.g4 {
+    grid-area: d4;    
+}
+.g5 {
+    grid-area: d5;    
+}
+.g6 {
+    grid-area: d6;    
+}
+.g7 {
+    grid-area: d7;    
+}
+.g8 {
+    grid-area: d8;    
+}
+.g9 {
+    grid-area: d9;    
+}
+.g10 {
+    grid-area: d10;    
+}

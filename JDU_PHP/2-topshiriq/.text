@@ -1,0 +1,27 @@
+; 1. PHPdayangi (2-topshiriq) nomli proekt yarating .
+
+
+; 2. PHPda5taxar xil tipdagi o’zgaruvchilar yarating .
+
+
+
+; 3. A , BvaC nomlio’zgaruvchilar yarating ularning qaysi bir eng
+; katta va qaysi biri eng kichkina ekanligini aniqlovchi dastur
+; tuzing.
+
+
+; 4. Talabalning bahosi va darsga qatnashish ko’rsatkichi bo’yicha
+; talaba fanda o’tgan yoki o’tmaganligini aniqlovchi dastur
+; tuzing.(Bunda agar talaba 70% dan kam darsga qatnashgan
+; bo’lsa bu fandan yiqiladi, agar talaba 56% dan 70% gacha- 3
+; baho , 71% dan 85%gacha 4baho , 86%dan100%foizgacha 5
+; baho).
+
+
+
+; 5. username(jdu_talabaID) va parol(TalabaID) nomli o’zgaruvchilar
+; yarating va bu o’zgaruvchilarga qiymatlar o’zlashtirib keyin if
+; operator yordamida tekshiring agar birortasi to’g’ri bo’lmasa
+; (Username xato yoki parol xato ) agar ikkalasi to’g’ri bo’lsa (Siz
+; muvaffaqiyatli kirdingiz deb brauzerda chiqarish ) dasturini
+; tuzing.

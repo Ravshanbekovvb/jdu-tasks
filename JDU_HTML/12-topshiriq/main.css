@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 10px;
+}
+
+.schet {
+    margin: 0 100px 10px 100px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.who {
+    text-align: center;
+}
+
+.info {
+    text-align: center;
+    font-size: 30px;
+}
+
+.images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.comps_image,
+.my_image {
+    width: 300px;
+    height: 300px;
+    margin:  30px;
+}
+
+.buttons {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.buttons button{
+    margin: 0 15px;
+    padding: 10px 40px;
+    border-radius: 15px;
+    transition: all 0.5s ease;
+    box-shadow: 5px 5px 10px;
+}
+
+.buttons button:hover {
+    background-color: yellow;
+}
+
+.buttons button:active {
+    transition: none;
+    box-shadow: none;
+}

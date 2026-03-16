@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Simple Chess Game</title>
+		<style>
+			body {
+				font-family: Arial, sans-serif;
+				text-align: center;
+			}
+
+			#chessboard {
+				display: grid;
+				grid-template-columns: repeat(8, 60px);
+				grid-template-rows: repeat(8, 60px);
+				margin: 20px auto;
+				border: 2px solid black;
+				width: 480px;
+				height: 480px;
+			}
+
+			.cell {
+				width: 60px;
+				height: 60px;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				font-size: 24px;
+			}
+
+			.white {
+				background-color: #f0d9b5;
+			}
+
+			.black {
+				background-color: #b58863;
+			}
+
+			.selected {
+				outline: 3px solid yellow;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Simple Chess Game</h1>
+		<p>Click on a piece to move it (basic functionality).</p>
+		<div id="chessboard"></div>
+
+		<script>
+			// Create the chessboard
+			const chessboard = document.getElementById('chessboard')
+			const pieces = {
+				white: {
+					pawn: '♙',
+					rook: '♖',
+					knight: '♘',
+					bishop: '♗',
+					queen: '♕',
+					king: '♔',
+				},
+				black: {
+					pawn: '♟',
+					rook: '♜',
+					knight: '♞',
+					bishop: '♝',
+					queen: '♛',
+					king: '♚',
+				},
+			}
+
+			const initialBoard = [
+				['♜', '♞', '♝', '♛', '♚', '♝', '♞', '♜'],
+				['♟', '♟', '♟', '♟', '♟', '♟', '♟', '♟'],
+				['', '', '', '', '', '', '', ''],
+				['', '', '', '', '', '', '', ''],
+				['', '', '', '', '', '', '', ''],
+				['', '', '', '', '', '', '', ''],
+				['♙', '♙', '♙', '♙', '♙', '♙', '♙', '♙'],
+				['♖', '♘', '♗', '♕', '♔', '♗', '♘', '♖'],
+			]
+
+			let selectedCell = null
+			let currentPlayer = 'white'
+
+			function createChessboard() {
+				chessboard.innerHTML = ''
+
+				for (let row = 0; row < 8; row++) {
+					for (let col = 0; col < 8; col++) {
+						const cell = document.createElement('div')
+						cell.classList.add('cell')
+						cell.classList.add((row + col) % 2 === 0 ? 'white' : 'black')
+						cell.dataset.row = row
+						cell.dataset.col = col
+
+						const piece = initialBoard[row][col]
+						if (piece) {
+							cell.textContent = piece
+						}
+
+						cell.addEventListener('click', () => onCellClick(cell))
+						chessboard.appendChild(cell)
+					}
+				}
+			}
+
+			function onCellClick(cell) {
+				const row = parseInt(cell.dataset.row)
+				const col = parseInt(cell.dataset.col)
+
+				if (selectedCell) {
+					movePiece(selectedCell, cell)
+					selectedCell.classList.remove('selected')
+					selectedCell = null
+				} else if (initialBoard[row][col]) {
+					selectedCell = cell
+					cell.classList.add('selected')
+				}
+			}
+
+			function movePiece(fromCell, toCell) {
+				const fromRow = parseInt(fromCell.dataset.row)
+				const fromCol = parseInt(fromCell.dataset.col)
+				const toRow = parseInt(toCell.dataset.row)
+				const toCol = parseInt(toCell.dataset.col)
+
+				const piece = initialBoard[fromRow][fromCol]
+				initialBoard[fromRow][fromCol] = ''
+				initialBoard[toRow][toCol] = piece
+
+				createChessboard()
+			}
+
+			createChessboard()
+		</script>
+	</body>
+</html>

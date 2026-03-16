@@ -1,0 +1,1 @@
+print('ismim \n behruz')

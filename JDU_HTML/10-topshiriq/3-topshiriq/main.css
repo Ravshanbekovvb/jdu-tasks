@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 10px;
+}
+
+.container {
+    margin: 0 auto;
+    min-width: 64rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.grid {
+    max-height: 100vh;
+    min-height: 100vh;
+    display: grid;
+    grid-row-gap: 1rem;
+    grid-column-gap: 0.5rem;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+    'd6 d6 d6 d6 d6 d6 d7 d7 d7 d7 d7 d7'
+    'd5 d5 d5 d5 d5 d5 d5 d5 d5 d5 d5 d5'
+    'd5 d5 d5 d5 d5 d5 d5 d5 d5 d5 d5 d5'
+    'd5 d5 d5 d5 d5 d5 d5 d5 d5 d5 d5 d5'
+    'd2 d2 d2 d2 d3 d3 d3 d3 d4 d4 d4 d4'
+    'd2 d2 d2 d2 d3 d3 d3 d3 d4 d4 d4 d4'
+    'd1 d1 d8 d8 d9 d9 d10 d10 d11 d11 d12 d12';
+}
+
+.g1 {
+    background-color: #faa430;
+    grid-area: d6;
+}
+.g2 {
+    background-color: #faa430;
+    grid-area: d7;
+}
+.g3 {
+    background-color: #d9ed00;
+    grid-area: d5;
+}
+.g4 {
+    background-color: #4987d0;
+    grid-area: d2;
+}
+.g5 {
+    background-color: #4987d0;
+    grid-area: d3;
+}
+.g6 {
+    background-color: #4987d0;
+    grid-area: d4;
+}
+.g7 {
+    background-color: #4b4b4b;
+    grid-area: d1;
+}
+.g8 {
+    background-color: #4b4b4b;
+    grid-area: d8;
+}
+.g9 {
+    background-color: #4b4b4b;
+    grid-area: d9;
+}
+.g10 {
+    background-color: #4b4b4b;
+    grid-area: d10;
+}
+.g11 {
+    background-color: #4b4b4b;
+    grid-area: d11;
+}
+.g12 {
+    background-color: #4b4b4b;
+    grid-area: d12;
+}

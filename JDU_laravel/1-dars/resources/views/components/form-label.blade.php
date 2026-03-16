@@ -1,0 +1,1 @@
+<label class="mb-3">{{$slot}}</label>

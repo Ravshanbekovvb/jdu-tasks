@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    margin: 10px;
+}
+
+.grid {
+    padding: 20px;
+    background-color: #2a2e56;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-gap: 20px;
+    grid-template-areas: 
+    "d1 d2 d2 d3"
+    "d1 d4 d5 d6"
+    "d1 d7 d8 d6";
+    min-height: 100vh;
+}
+
+.g{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.g1 {
+    background-color: #6ebe4f;
+    grid-area: d1;
+}
+.g2 {
+    background-color: #6ebe4f;
+    grid-area: d2;
+}
+.g3 {
+    background-color: #ec3436;
+    grid-area: d3;
+}
+.g4 {
+    background-color: #fbb22f;
+    grid-area: d4;
+}
+.g5 {
+    background-color: #ec3436;
+    grid-area: d5;
+}
+.g6 {
+    background-color: #6ebe4f;
+    grid-area: d6;
+}
+.g7 {
+    background-color: #ec3436;
+    grid-area: d7;
+}
+.g8 {
+    background-color: #fbb22f;
+    grid-area: d8;
+}

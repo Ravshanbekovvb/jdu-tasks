@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.background_fon {
+    width: 100vw;
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.music-player {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.controlss {
+    padding: 20px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.controlss i {
+    border-radius: 50%;
+    color: white;
+    border: 4px solid white;
+    margin: 0 5px ;
+}
+
+.controlss i:hover {
+    color: black;
+    border-color: black;
+}
+
+.musics{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+
+.music {
+    cursor: pointer;
+    display: flex;
+    margin: 7px 7px 7px 0;   
+    font-size: 25px; 
+    color: white;
+}
+
+.music:hover .bxs-music {
+    color: red;
+}
+
+.bxs-music {
+    margin-right: 10px;
+}
+
+.section-2 {
+    width: 350px;
+    padding: 30px;
+    font-size: 31px;
+    color: white;
+}
+
+.city::placeholder{
+    color: rgb(255, 255, 255);
+}
+
+.city {
+    width: 100%;
+    font-size: 35px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid white;
+    padding: 5px;
+    color: black;
+}
+
+.city:focus{
+    outline: none;
+}
+
+.section-3 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.time {
+    position: relative;
+    top: -90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.Time1 {
+    font-size: 90px;
+}
+
+.date1 {
+    font-size: 50px;
+}
+
+.hello {
+    font-size: 40px;
+}
+
+.bx-chevron-left:hover {
+    color: rgb(119, 119, 119);
+}
+
+.bx-chevron-right:hover{
+    color: rgb(119, 119, 119);
+}
+
+.section-4 {
+    position: relative;
+    top: -90px;
+    margin: 0 auto;
+    width: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin-top: 30px;
+}
+
+.bx-sync:hover {
+    color: rgb(70, 70, 70);
+}
+
+.gaplar_author {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:10px;
+}

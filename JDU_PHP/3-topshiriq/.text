@@ -1,0 +1,18 @@
+1. PHPdayangi (3-topshiriq) nomli proekt yarating.
+
+
+2. For operatori yordamida 1 dan 100 gacha sonlarni ekranga
+chiqaruvchi dastur tuzing (Har bitta qatorda 10 tadan son chiqsin
+va 10 ga qoldiqsiz bo’lingan sonlar qalin shriftda chiqsin).
+
+
+3. while operatori yordamida rasmdagi ko’paytirish jadvalini
+chiqaruvchi dastur tuzing.
+
+
+4. talabalar nomli massiv yarating va foreach operatori yordamida
+ularning ro’yhatini ekrangi (HTML ol va li )teglari yordamida
+brauzerda chiqaring .
+
+5. Berilgan son tub yoki tub emas ekanligini aniqlovchi dastur
+tuzing ( while operatori yordamida )
